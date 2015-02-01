@@ -17,18 +17,18 @@ the key issues for performance in an object oriented system.
 ###Module Description
 <table>
 <tr>
-<td>Course Title:</td>
+<td><strong>Course Title:</strong></td>
 <td>Object Oriented Analysis & Design 2</td>
 </tr>
 <tr>
-<td>Module Code:</td>
+<td><strong>Module Code:</strong></td>
 <td>OOSD H3002</td>
 </tr>
 <tr>
-<td>NFQ Level:</td>
+<td><strong>NFQ Level:</strong></td>
 <td>7</td>
 </tr><tr>
-<td>ECTS Credits:</td>
+<td><strong>ECTS Credits:</strong></td>
 <td>5</td>
 </tr>
 </table>
