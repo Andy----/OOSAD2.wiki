@@ -14,9 +14,21 @@ the key issues for performance in an object oriented system.
 3. Identify the Relational and Object Data Management Strategies, and be able to map an OO model to a Relational Database schema.
 4. Assess the quality of an object model by applying appropriate metrics.
 
-|MODULE DETAILS||
----|---
-|**Course Title:**|Object Oriented Analysis & Design 2|
-|**Module Code:**|OOSD H3002|
-|**NFQ Level:**|7|
-|**ECTS Credits:**|5|
+###Module Description
+<table>
+<tr>
+<td>Course Title:</td>
+<td>Object Oriented Analysis & Design 2</td>
+</tr>
+<tr>
+<td>Module Code:</td>
+<td>OOSD H3002</td>
+</tr>
+<tr>
+<td>NFQ Level:</td>
+<td>7</td>
+</tr><tr>
+<td>ECTS Credits:</td>
+<td>5</td>
+</tr>
+</table>
